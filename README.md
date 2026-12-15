@@ -1,47 +1,41 @@
-# Landing page — Lucas Gabriel
+# Portfólio de Lucas Gabriel
 
-Portfólio pessoal de **Lucas Gabriel**, estudante de Ciência da Computação e desenvolvedor full stack.
-A página reúne apresentação, habilidades, projetos e um formulário de contato.
+**No ar:** https://prequelunsainted.github.io/landing-page/
 
-**Ver online:** https://prequelunsainted.github.io/landing-page/
+Página pessoal com apresentação, habilidades, projetos, trajetória e contato. A abertura é um mapa de Rondônia:
+passe o mouse, ou toque, em um dos 52 municípios para ver o nome e a população.
 
-## O que tem na página
+![Abertura da página, com o mapa de Rondônia](assets/og.jpg)
 
-- **Apresentação** com foto, resumo e números.
-- **Habilidades** por área: desenvolvimento, dados, geotecnologias (pacote ArcGIS), IA e ferramentas.
-- **Projetos em destaque**, com imagens que vêm direto dos repositórios no GitHub:
-  [Titanium Finance](https://github.com/Prequelunsainted/titanium-finance),
-  [Gamera](https://github.com/Prequelunsainted/Gamera-Secure-Password-Generator) e
-  [Afya Admin](https://github.com/Prequelunsainted/afya-admin).
-- **Também no GitHub:** lista e contagem de repositórios lidas da API do GitHub ao abrir a página.
-- **Formulário de contato** com validação. Como o site é estático, o envio abre o aplicativo de e-mail
-  com a mensagem preenchida (`mailto:`).
+## Como é feito
 
-## Tecnologias
+HTML, CSS e JavaScript puros, sem dependências nem build.
 
-HTML5, CSS3 e JavaScript puro, sem dependências nem etapa de build. Fontes Outfit e Inter (Google Fonts)
-e ícones de linguagens do [Devicon](https://devicon.dev).
+```
+index.html   página
+style.css    estilos (cores e espaços no início do arquivo)
+main.js      menu, mapa e formulário
+mapa.js      contorno e população dos municípios
+assets/      imagens e currículo em PDF
+```
 
-## Como rodar localmente
+O formulário valida os campos e abre o aplicativo de e-mail com a mensagem pronta. Nada é enviado nem guardado pela página.
+
+## Rodar no computador
 
 ```bash
 python -m http.server 8000
-# abra http://localhost:8000
 ```
 
-## Estrutura
-
-```
-index.html        # página
-style.css         # estilos (tema escuro, roxo e azul)
-main.js           # menu, GitHub ao vivo e formulário
-assets/
-  perfil.jpg      # foto de perfil
-  curriculo.pdf   # currículo
-  arcgis/         # logos do pacote ArcGIS
-```
+Depois abra http://localhost:8000.
 
 ## Créditos
 
-Os logos do ArcGIS (Map Viewer, Dashboards, Experience Builder e StoryMaps) e suas marcas pertencem à Esri
-e são usados aqui apenas para indicar as ferramentas com que o autor trabalha.
+- Imagem de satélite: Esri, Maxar, Earthstar Geographics
+- Malha municipal e população: IBGE, Censo 2022
+- Fonte: Archivo (Google Fonts)
+
+## In English
+
+Personal portfolio in plain HTML, CSS and JavaScript, with no build step. The opening screen is a map of Rondônia, Brazil:
+hover or tap one of its 52 municipalities to see its name and population. The page itself is in Portuguese.
