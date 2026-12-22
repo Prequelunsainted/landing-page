@@ -2,10 +2,10 @@
 
 **No ar:** https://prequelunsainted.github.io/landing-page/
 
-Página pessoal com apresentação, habilidades, projetos, trajetória e contato. A abertura é um mapa de Rondônia:
-passe o mouse, ou toque, em um dos 52 municípios para ver o nome e a população.
+Página pessoal com apresentação, habilidades, projetos e contato, em tema escuro e claro.
+A abertura é uma arte em vermelho e preto, uma mão robótica tocando guitarra, com uma luz de palco que segue o mouse.
 
-![Abertura da página, com o mapa de Rondônia](assets/og.jpg)
+![Arte da abertura](assets/banner.webp)
 
 ## Como é feito
 
@@ -13,12 +13,12 @@ HTML, CSS e JavaScript puros, sem dependências nem build.
 
 ```
 index.html   página
-style.css    estilos (cores e espaços no início do arquivo)
-main.js      menu, mapa e formulário
-mapa.js      contorno e população dos municípios
+style.css    estilos (cores dos dois temas no início do arquivo)
+main.js      tema, menu, luz do banner, movimento dos projetos e formulário
 assets/      imagens e currículo em PDF
 ```
 
+O tema segue o do aparelho na primeira visita e guarda a escolha no navegador.
 O formulário valida os campos e abre o aplicativo de e-mail com a mensagem pronta. Nada é enviado nem guardado pela página.
 
 ## Rodar no computador
@@ -31,11 +31,9 @@ Depois abra http://localhost:8000.
 
 ## Créditos
 
-- Imagem de satélite: Esri, Maxar, Earthstar Geographics
-- Malha municipal e população: IBGE, Censo 2022
-- Fonte: Archivo (Google Fonts)
+- Fontes: Archivo e Source Serif 4 (Google Fonts)
 
 ## In English
 
-Personal portfolio in plain HTML, CSS and JavaScript, with no build step. The opening screen is a map of Rondônia, Brazil:
-hover or tap one of its 52 municipalities to see its name and population. The page itself is in Portuguese.
+Personal portfolio in plain HTML, CSS and JavaScript, with no build step, in dark and light themes.
+The opening banner is a red and black artwork lit by a stage light that follows the cursor. The page itself is in Portuguese.

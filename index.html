@@ -4,166 +4,190 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Lucas Gabriel, desenvolvedor em Porto Velho</title>
-  <meta name="description" content="Lucas Gabriel faz aplicativos e mapas em Porto Velho, Rondônia. Projetos em Python, JavaScript e SQL, experiência com ArcGIS, currículo e contato.">
-  <meta name="theme-color" content="#101a12">
+  <meta name="description" content="Lucas Gabriel, desenvolvedor full stack, web designer e modelador 3D em Porto Velho, Rondônia. Projetos, currículo e contato.">
+  <meta name="theme-color" content="#0b0b0b">
   <link rel="canonical" href="https://prequelunsainted.github.io/landing-page/">
   <meta property="og:title" content="Lucas Gabriel, desenvolvedor em Porto Velho">
-  <meta property="og:description" content="Aplicativos e mapas feitos em Rondônia. Projetos, currículo e contato.">
+  <meta property="og:description" content="Desenvolvedor full stack, web designer e modelador 3D. Projetos, currículo e contato.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://prequelunsainted.github.io/landing-page/">
   <meta property="og:image" content="https://prequelunsainted.github.io/landing-page/assets/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101a12'/%3E%3Cpath d='M22 14v36h22' fill='none' stroke='%23e3ae6b' stroke-width='8'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0b0b'/%3E%3Cpath d='M22 14v36h22' fill='none' stroke='%23e8150f' stroke-width='8'/%3E%3C/svg%3E">
+  <script>
+    /* tema antes de pintar a página, para não piscar */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('tema'); } catch (e) {}
+      if (t !== 'claro' && t !== 'escuro') t = matchMedia('(prefers-color-scheme: light)').matches ? 'claro' : 'escuro';
+      document.documentElement.dataset.tema = t;
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=43">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=49">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="gh" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol></svg>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="header">
     <div class="wrap bar">
       <a class="logo" href="#inicio">Lucas Gabriel</a>
       <nav class="links" id="nav" aria-label="Principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#trajetoria">Trajetória</a>
-        <a href="#contato">Contato</a>
+        <a href="#sobre"><span class="n">01</span>Sobre</a>
+        <a href="#projetos"><span class="n">02</span>Projetos</a>
+        <a href="#contato"><span class="n">03</span>Contato</a>
       </nav>
-      <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
+      <div class="ferramentas">
+        <button class="icone" id="tema" type="button" aria-label="Mudar para o tema claro">
+          <svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+          <svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="icone burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="conteudo">
-    <section class="hero" id="inicio" aria-labelledby="titulo">
-      <div class="cena" id="cena">
-        <img src="assets/satelite.webp" width="1800" height="1365" alt="Imagem de satélite de Rondônia, com o rio Madeira passando por Porto Velho" fetchpriority="high">
+    <section class="banner" id="inicio" aria-labelledby="titulo">
+      <div class="palco" id="palco">
+        <img class="base" src="assets/banner.webp" width="1280" height="794" alt="Mão robótica vermelha tocando o braço de uma guitarra, sobre fundo preto com fumaça" fetchpriority="high">
+        <img class="tinta" src="assets/banner.webp" width="1280" height="794" alt="" aria-hidden="true">
       </div>
-      <div class="wrap hero-texto">
-        <h1 id="titulo">Faço aplicativos e mapas em Rondônia</h1>
-        <p>Sou o Lucas, estudante de Ciência da Computação e estagiário de geotecnologias no governo do estado, em Porto Velho</p>
+      <div class="wrap banner-texto">
+        <p class="sobretitulo">Portfólio · Porto Velho, Rondônia</p>
+        <h1 id="titulo"><span>Lucas</span><span class="vazado">Gabriel</span></h1>
+        <p class="linha-fina">Desenvolvedor full stack, web designer, modelador 3D e entusiasta de geoprocessamento e mapas.</p>
         <div class="acoes">
-          <a class="btn claro" href="#projetos">Ver projetos</a>
+          <a class="btn cheio" href="#projetos">Ver projetos</a>
           <a class="btn linha" href="assets/curriculo.pdf" target="_blank" rel="noopener">Currículo em PDF</a>
         </div>
       </div>
-      <div class="wrap hero-pe">
-        <p class="leitura" id="leitura" aria-hidden="true"><b>Porto Velho</b><span>460.434 habitantes</span></p>
-        <p class="fonte">Imagem: Esri, Maxar, Earthstar Geographics. Malha e população: IBGE, Censo 2022</p>
+    </section>
+
+    <section class="sec sobre" id="sobre" aria-labelledby="h-sobre">
+      <div class="wrap sobre-in">
+        <img class="retrato" src="assets/retrato.webp?v=2" width="960" height="1200" alt="Lucas Gabriel, de camisa branca e gravata azul-marinho, em foto no espelho" loading="lazy">
+        <h2 class="rotulo" id="h-sobre">Sobre mim</h2>
+        <p class="abre">Estou no 5º período de Ciência da Computação no Centro Universitário Afya São Lucas, com formatura prevista para 2028.</p>
+        <p>Desde setembro de 2025 sou estagiário da GEODE, a coordenadoria de geointeligência da Secretaria de Desenvolvimento Econômico de Rondônia. Lá trabalho com mapas, consultas SQL e automações.</p>
+
+        <h3>O que eu faço</h3>
+        <dl class="areas">
+          <div><dt>Aplicativos e web</dt><dd>Python, JavaScript, TypeScript, C#, HTML e CSS</dd></div>
+          <div><dt>Design e 3D</dt><dd>Web design, modelagem 3D, three.js e GSAP</dd></div>
+          <div><dt>Dados</dt><dd>SQL, PostgreSQL, SQLite, Supabase, Excel e Matplotlib</dd></div>
+          <div><dt>Mapas</dt><dd>ArcGIS Pro, ArcGIS Online, Experience Builder, Dashboards, StoryMaps e Survey123</dd></div>
+          <div><dt>Automação e IA</dt><dd>Rotinas em Python e C#, agentes e engenharia de prompts</dd></div>
+          <div><dt>Publicação</dt><dd>Git, GitHub Actions, testes automatizados, PWA e PyInstaller</dd></div>
+        </dl>
+
+        <h3>O que procuro</h3>
+        <p>Estágio ou vaga júnior em desenvolvimento, dados ou geoprocessamento. Também faço sites e sistemas por encomenda.</p>
       </div>
     </section>
 
-    <section class="sec wrap sobre" id="sobre" aria-labelledby="h-sobre">
-      <img class="retrato" src="assets/retrato.webp" width="960" height="1200" alt="Lucas Gabriel, de terno preto, camisa branca e gravata" loading="lazy">
-      <div>
-        <h2 id="h-sobre">Sobre mim</h2>
-        <p class="abre">Gosto de pegar uma tarefa que alguém faz na mão, como anotar pedidos, controlar gastos ou procurar um dado do estado, e transformar em um programa que a pessoa consegue usar.</p>
-        <p>Estou no 5º período de Ciência da Computação no Centro Universitário Afya São Lucas, com formatura prevista para 2028. Desde setembro de 2025 sou estagiário da GEODE, a coordenadoria de geointeligência da SEDEC, onde trabalho com mapas, consultas SQL e automações.</p>
-        <p>Procuro estágio ou vaga júnior em desenvolvimento, dados ou geoprocessamento. Também faço projetos por encomenda.</p>
-      </div>
-    </section>
-
-    <section class="sec wrap" id="habilidades" aria-labelledby="h-hab">
-      <h2 id="h-hab">Habilidades</h2>
-      <dl class="areas">
-        <div><dt>Aplicativos e web</dt><dd>Python, JavaScript, TypeScript, C#, HTML e CSS</dd><dd class="onde">Projetos abaixo, exercícios da faculdade e automações do estágio</dd></div>
-        <div><dt>Dados</dt><dd>SQL, PostgreSQL, SQLite, Supabase, Excel e Matplotlib</dd><dd class="onde">Consultas ao banco geográfico da secretaria, Lotuzz e Titanium Finance</dd></div>
-        <div><dt>Mapas</dt><dd>ArcGIS Pro, ArcGIS Online, Experience Builder, Dashboards, StoryMaps e Survey123</dd><dd class="onde">Mapas, painéis e formulários de campo da GEODE</dd></div>
-        <div><dt>Automação e IA</dt><dd>Rotinas em Python e C#, agentes e engenharia de prompts</dd><dd class="onde">Relatórios técnicos e tarefas repetidas do setor</dd></div>
-        <div><dt>Publicação</dt><dd>Git, GitHub Actions, testes automatizados, PWA e PyInstaller</dd><dd class="onde">Titanium Finance e Gamera</dd></div>
-      </dl>
-    </section>
-
-    <section class="projetos" id="projetos" aria-labelledby="h-proj">
+    <section class="sec projetos" id="projetos" aria-labelledby="h-proj">
       <div class="wrap">
-        <h2 id="h-proj">Projetos</h2>
+        <h2 class="rotulo" id="h-proj">Projetos em destaque</h2>
 
-        <article class="projeto grande">
+        <article class="projeto">
+          <a class="tela" href="https://github.com/Prequelunsainted/lotuzz" target="_blank" rel="noopener" aria-label="Lotuzz no GitHub">
+            <img src="assets/lotuzz-site.webp" width="1366" height="860" alt="Site do Lotuzz no computador, com o prato do dia e o botão para montar a marmita" loading="lazy">
+          </a>
           <div class="texto">
+            <p class="num">01</p>
             <h3>Lotuzz</h3>
             <p class="oque">Pedidos online para marmitarias</p>
             <p>O cliente monta a marmita no celular e a cozinha recebe a comanda em um painel ao vivo. O pagamento pode ser por Pix, cartão ou na retirada.</p>
             <p>O preço é calculado no banco de dados, nunca no navegador, e cada usuário do painel só vê o que tem permissão para ver.</p>
             <p class="com">JavaScript, Supabase, PostgreSQL e Mercado Pago</p>
-            <p class="abrir"><a href="https://github.com/Prequelunsainted/lotuzz" target="_blank" rel="noopener">Ver o código</a></p>
-          </div>
-          <div class="telas">
-            <img src="assets/lotuzz-site.webp" width="1366" height="860" alt="Site do Lotuzz no computador, com o prato do dia e o botão para montar a marmita" loading="lazy">
-            <img class="celular" src="assets/lotuzz-celular.webp" width="390" height="844" alt="O mesmo site no celular" loading="lazy">
+            <p class="abrir"><a class="gh" href="https://github.com/Prequelunsainted/lotuzz" target="_blank" rel="noopener" aria-label="Código do Lotuzz no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></p>
           </div>
         </article>
 
-        <article class="projeto grande">
+        <article class="projeto">
+          <a class="tela" href="https://github.com/Prequelunsainted/barbearia-navalha-3d" target="_blank" rel="noopener" aria-label="L&amp;A Carvalho Studio no GitHub">
+            <img src="assets/barbearia.webp" width="1366" height="800" alt="Abertura do site da barbearia L&amp;A Carvalho Studio, com a navalha 3D" loading="lazy">
+          </a>
           <div class="texto">
+            <p class="num">02</p>
+            <h3>L&amp;A Carvalho Studio</h3>
+            <p class="oque">Site de uma barbearia em Porto Velho</p>
+            <p>Vitrine com uma navalha em 3D que abre conforme a página rola e corta a frase “preço alto”. Reúne os serviços com preço, fotos, avaliações e um botão de agendar em cada serviço.</p>
+            <p class="com">JavaScript, three.js, GSAP, HTML e CSS</p>
+            <p class="abrir"><a href="https://lacarvalhostudio.netlify.app/" target="_blank" rel="noopener">Ver o site</a><a class="gh" href="https://github.com/Prequelunsainted/barbearia-navalha-3d" target="_blank" rel="noopener" aria-label="Código da L&amp;A Carvalho Studio no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></p>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <a class="tela" href="https://github.com/Prequelunsainted/arara-3d-loja-rock" target="_blank" rel="noopener" aria-label="Máquina do Mal no GitHub">
+            <img src="assets/maquina-do-mal.webp" width="1440" height="900" alt="Site da Máquina do Mal, com camisetas penduradas em uma arara 3D ao lado do nome da loja" loading="lazy">
+          </a>
+          <div class="texto">
+            <p class="num">03</p>
+            <h3>Máquina do Mal</h3>
+            <p class="oque">Protótipo para uma loja de camisetas de rock</p>
+            <p>As camisetas ficam penduradas em uma arara 3D. A pessoa tira uma do cabide, escolhe o tamanho e envia o pedido pronto pelo WhatsApp ou pelo Direct.</p>
+            <p>A arara é toda feita em código, sem arquivo de modelo 3D. Na demonstração, as bandas, as estampas e os preços são inventados.</p>
+            <p class="com">JavaScript, three.js, GSAP, HTML e CSS</p>
+            <p class="abrir"><a href="https://prequelunsainted.github.io/arara-3d-loja-rock/demo/" target="_blank" rel="noopener">Abrir a demonstração</a><a class="gh" href="https://github.com/Prequelunsainted/arara-3d-loja-rock" target="_blank" rel="noopener" aria-label="Código da Máquina do Mal no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></p>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <a class="tela" href="https://github.com/Prequelunsainted/ide-rondonia" target="_blank" rel="noopener" aria-label="IDE Rondônia no GitHub">
+            <img src="assets/ide.webp" width="1200" height="750" alt="Página da IDE Rondônia com o mapa 3D dos municípios por população" loading="lazy">
+          </a>
+          <div class="texto">
+            <p class="num">04</p>
             <h3>IDE Rondônia</h3>
             <p class="oque">Mapa 3D dos 52 municípios</p>
             <p>Uma página que apresenta a Infraestrutura de Dados Espaciais do estado para quem nunca usou um mapa técnico. Dá para girar o mapa, clicar em um município e comparar população, PIB e rebanho.</p>
             <p>É um projeto pessoal, não o site oficial. Os dados são do IBGE, tratados com scripts em Python.</p>
             <p class="com">JavaScript, three.js, GSAP e Python</p>
-            <p class="abrir"><a href="https://prequelunsainted.github.io/ide-rondonia/" target="_blank" rel="noopener">Abrir o mapa</a><a href="https://github.com/Prequelunsainted/ide-rondonia" target="_blank" rel="noopener">Ver o código</a></p>
-          </div>
-          <div class="telas">
-            <img src="assets/ide.webp" width="1200" height="750" alt="Página da IDE Rondônia com o mapa 3D dos municípios por população" loading="lazy">
+            <p class="abrir"><a href="https://prequelunsainted.github.io/ide-rondonia/" target="_blank" rel="noopener">Abrir o mapa</a><a class="gh" href="https://github.com/Prequelunsainted/ide-rondonia" target="_blank" rel="noopener" aria-label="Código da IDE Rondônia no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></p>
           </div>
         </article>
 
-        <div class="par">
-          <article class="projeto">
+        <article class="projeto">
+          <a class="tela" href="https://github.com/Prequelunsainted/titanium-finance" target="_blank" rel="noopener" aria-label="Titanium Finance no GitHub">
             <img src="assets/titanium.webp" width="1280" height="840" alt="Painel do Titanium Finance com saldo, receitas, despesas e gráficos" loading="lazy">
+          </a>
+          <div class="texto">
+            <p class="num">05</p>
             <h3>Titanium Finance</h3>
             <p class="oque">Controle de gastos que funciona sem internet</p>
             <p>Programa para computador e aplicativo para celular. Mostra saldo, gastos por categoria e orçamentos, e guarda tudo no próprio aparelho.</p>
             <p class="com">Python, SQLite e JavaScript</p>
-            <p class="abrir"><a href="https://prequelunsainted.github.io/titanium-finance/mobile/" target="_blank" rel="noopener">Abrir no celular</a><a href="https://github.com/Prequelunsainted/titanium-finance" target="_blank" rel="noopener">Ver o código</a></p>
-          </article>
-          <article class="projeto">
+            <p class="abrir"><a href="https://prequelunsainted.github.io/titanium-finance/mobile/" target="_blank" rel="noopener">Abrir no celular</a><a class="gh" href="https://github.com/Prequelunsainted/titanium-finance" target="_blank" rel="noopener" aria-label="Código do Titanium Finance no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></p>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <a class="tela" href="https://github.com/Prequelunsainted/Gamera-Secure-Password-Generator" target="_blank" rel="noopener" aria-label="Gamera no GitHub">
             <img src="assets/gamera.webp" width="1040" height="740" alt="Gamera com uma frase-senha gerada e o medidor de força" loading="lazy">
+          </a>
+          <div class="texto">
+            <p class="num">06</p>
             <h3>Gamera</h3>
-            <p class="oque">Gerador de senhas com tema de kaiju</p>
+            <p class="oque">Gerador de senhas seguras</p>
             <p>Cria senhas e frases-senha, estima o tempo para quebrá-las e limpa a área de transferência depois de 30 segundos. Nenhuma senha é gravada.</p>
             <p class="com">Python e JavaScript</p>
-            <p class="abrir"><a href="https://prequelunsainted.github.io/Gamera-Secure-Password-Generator/mobile/" target="_blank" rel="noopener">Abrir no celular</a><a href="https://github.com/Prequelunsainted/Gamera-Secure-Password-Generator/releases/latest" target="_blank" rel="noopener">Baixar para Windows</a><a href="https://github.com/Prequelunsainted/Gamera-Secure-Password-Generator" target="_blank" rel="noopener">Ver o código</a></p>
-          </article>
-        </div>
+            <p class="abrir"><a href="https://prequelunsainted.github.io/Gamera-Secure-Password-Generator/mobile/" target="_blank" rel="noopener">Abrir no celular</a><a href="https://github.com/Prequelunsainted/Gamera-Secure-Password-Generator/releases/latest" target="_blank" rel="noopener">Baixar para Windows</a><a class="gh" href="https://github.com/Prequelunsainted/Gamera-Secure-Password-Generator" target="_blank" rel="noopener" aria-label="Código do Gamera no GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span></a></p>
+          </div>
+        </article>
       </div>
-    </section>
-
-    <section class="sec wrap" id="trajetoria" aria-labelledby="h-traj">
-      <h2 id="h-traj">Trajetória</h2>
-      <ol class="linha-tempo">
-        <li>
-          <p class="quando">Set. 2025 até hoje</p>
-          <div>
-            <h3>Estagiário de TI e geotecnologias</h3>
-            <p class="lugar">GEODE, SEDEC, Governo do Estado de Rondônia</p>
-            <p>Mapas, painéis, StoryMaps e formulários de campo no ArcGIS. Consultas SQL para atender pedidos de dados da Assessoria de Comunicação. Automações em Python e C#, relatórios técnicos e manuais de usuário.</p>
-          </div>
-        </li>
-        <li>
-          <p class="quando">Até 2028</p>
-          <div>
-            <h3>Bacharelado em Ciência da Computação</h3>
-            <p class="lugar">Centro Universitário Afya São Lucas, 5º período</p>
-          </div>
-        </li>
-        <li>
-          <p class="quando">Curso complementar</p>
-          <div>
-            <h3>Informática Profissionalizante</h3>
-            <p class="lugar">DIGICURSOS, básico e intermediário</p>
-          </div>
-        </li>
-      </ol>
     </section>
 
     <section class="contato" id="contato" aria-labelledby="h-contato">
       <div class="wrap contato-in">
         <div>
-          <h2 id="h-contato">Contato</h2>
+          <h2 class="rotulo" id="h-contato">Contato</h2>
           <p>Conte sobre a vaga, o estágio ou o que você precisa que seja feito. Eu respondo por e-mail.</p>
           <ul class="canais">
             <li><span>E-mail</span><a href="mailto:lucas2907.office@gmail.com">lucas2907.office@gmail.com</a></li>
@@ -196,7 +220,7 @@
             <p class="err" id="e-msg"></p>
           </div>
           <div class="todo envio">
-            <button class="btn claro" type="submit">Escrever e-mail</button>
+            <button class="btn cheio" type="submit">Escrever e-mail</button>
             <p class="status" id="status" role="status" aria-live="polite">Abre o seu aplicativo de e-mail com a mensagem pronta</p>
           </div>
         </form>
@@ -211,7 +235,6 @@
     </div>
   </footer>
 
-  <script src="mapa.js?v=43" defer></script>
-  <script src="main.js?v=43" defer></script>
+  <script src="main.js?v=49" defer></script>
 </body>
 </html>
